@@ -1,0 +1,5 @@
+﻿  UnitTest1.cpp
+C:\Student\Lab12.9\Lab12.9\Source.cpp(98,49): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+  UnitTest1.vcxproj -> C:\Student\Lab12.9\x64\Debug\UnitTest1.dll
